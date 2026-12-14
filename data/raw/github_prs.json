@@ -1,0 +1,23 @@
+[
+  {
+    "id": "pr_101",
+    "ts": "2023-04-10T12:00:00",
+    "author": "Ananya Iyer",
+    "title": "Add Terraform modules for GKE cluster",
+    "body": "Introduces GCP infra as code, replaces EKS Terraform."
+  },
+  {
+    "id": "pr_118",
+    "ts": "2023-06-02T15:30:00",
+    "author": "Vikram Singh",
+    "title": "Migrate Postgres from RDS to Cloud SQL",
+    "body": "Data migration scripts and cutover plan."
+  },
+  {
+    "id": "pr_131",
+    "ts": "2023-07-18T10:05:00",
+    "author": "Priya Sharma",
+    "title": "Switch CI/CD deploy target to GCP",
+    "body": "Updates GitHub Actions to deploy to GKE."
+  }
+]

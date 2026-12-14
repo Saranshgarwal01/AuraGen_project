@@ -1,0 +1,23 @@
+[
+  {
+    "id": "INFRA-210",
+    "ts": "2023-01-20T09:00:00",
+    "reporter": "Priya Sharma",
+    "title": "Evaluate GCP as AWS alternative",
+    "description": "Cost and feature comparison for cloud migration."
+  },
+  {
+    "id": "INFRA-245",
+    "ts": "2023-03-31T10:00:00",
+    "reporter": "Vikram Singh",
+    "title": "Plan AWS to GCP migration",
+    "description": "Approved by CTO. Risks: egress cost, IAM mapping."
+  },
+  {
+    "id": "INFRA-301",
+    "ts": "2023-07-22T08:30:00",
+    "reporter": "Priya Sharma",
+    "title": "Decommission AWS production resources",
+    "description": "Post-cutover cleanup of EC2, RDS, Lambda."
+  }
+]

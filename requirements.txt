@@ -1,0 +1,6 @@
+python-dotenv==1.0.1
+requests==2.32.3
+pydantic==2.8.2
+llama-index==0.10.58
+llama-index-llms-ollama==0.2.2
+pandas==2.2.2
